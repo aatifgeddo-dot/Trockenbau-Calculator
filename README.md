@@ -108,8 +108,8 @@ This project is licensed under the **GNU General Public License v2.0 (GPL-2.0)**
 <a href="datenschutz.html">Datenschutzerklärung</a>
 </p>
 </footer>
-* **Status & Technologien:** Aktuell in Entwicklung (HTML5/CSS3) - Fokus auf Responsives Webdesign für mobile Endgeräte
-* **Hinweis zur Nutzung:** Dieses Repository dient ausschleßlichals Lern- und Entwicklungsprojekt: alle Inhalte sind vorläufig.
+* **Status & Technologien:**Aktuell in Entwicklung (HTML5/CSS3) - Fokus auf Responsives Webdesign für mobile Endgeräte
+* **Hinweis zur Nutzung:**Dieses Repository dient ausschleßlichals Lern- und Entwicklungsprojekt: alle Inhalte sind vorläufig.
 
    Github | Impressum | Datenschutz
 
