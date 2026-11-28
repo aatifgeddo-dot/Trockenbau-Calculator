@@ -100,16 +100,17 @@ Contributions, suggestions for improvement, and pull requests are very welcome! 
 
 This project is licensed under the **GNU General Public License v2.0 (GPL-2.0)** – see the [LICENSE](LICENSE) file for further details.
 ## Technische  Hinweis (Entwicklung)
-* Hauptdatei: 'index.html'
+* **Hauptdatei:** 'index.html'
 </fooer>
 <p>© 2026 TROCKENBAU CALCULATOR Alle Rechte Vorbehalten.</p>
-</p>
+<p>
 <a href="impressum.html">Impressum</a>
 <a href="datenschutz.html">Datenschutzerklärung</a>
 </p>
 </footer>
-* **Status & Technologien:** Aktuell in Entwicklung (HTML5/CSS3) - Fokus auf Responsives Webdesign für mobile Endgeräte
-* **Hinweis zur Nutzung:** Dieses Repository dient ausschleßlichals Lern- und Entwicklungsprojekt: alle Inhalte sind vorläufig.
+
+- **Status & Technologien:** Aktuell in Entwicklung (HTML5/CSS3) - Fokus auf Responsives Webdesign für mobile Endgeräte
+- **Hinweis zur Nutzung:** Dieses Repository dient ausschleßlichals Lern- und Entwicklungsprojekt: alle Inhalte sind vorläufig.
 
    Github | Impressum | Datenschutz
 
