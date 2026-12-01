@@ -2,8 +2,6 @@
 
 # Trockenbau-Calculator
 
-English
-Translate can make mistakes, so verify translations
 # 🏗️ Drywall Calculator (Scalable Web Application)
 
 ![Version]( https://shields.io )
