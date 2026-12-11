@@ -68,6 +68,7 @@ Drywall Calculator/
 
 ## 💻 Installation & Local Use
 
+
 No complex server is required for execution:
 
 1. **Clone the repository:**
