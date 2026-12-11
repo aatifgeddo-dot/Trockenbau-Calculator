@@ -99,6 +99,7 @@ Contributions, suggestions for improvement, and pull requests are very welcome! 
 ## 📄 License
 
 This project is licensed under the **GNU General Public License v2.0 (GPL-2.0)** – see the [LICENSE](LICENSE) file for further details.
+
 ## Technische  Hinweis (Entwicklung)
 
 <li>Hauptdatei:index.html</li>
@@ -107,6 +108,7 @@ This project is licensed under the **GNU General Public License v2.0 (GPL-2.0)**
 <p>
 <a href="impressum.html">Impressum</a>
 <a href="datenschutz.html">Datenschutzerklärung</a>
+  
 </p>
 </footer>
 
